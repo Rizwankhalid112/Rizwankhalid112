@@ -1,4 +1,3 @@
-# Muhammad Rizwan-ul-Hassan
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1218,50:1a3a2e,100:F59E0B&height=260&section=header&text=Muhammad%20Rizwan-ul-Hassan&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Python%20Backend%20Engineer&descSize=20&descAlignY=62&animation=fadeIn" width="100%" alt="Profile banner" />
