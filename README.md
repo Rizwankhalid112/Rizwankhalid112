@@ -1,1 +1,148 @@
-<!-- ═══════════════════════════════════════════════════════════════════════ Muhammad Rizwan-ul-Hassan — GitHub Profile README ═══════════════════════════════════════════════════════════════════════ --> <!-- HERO BANNER — big gradient with name --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1218,50:1a3a2e,100:F59E0B&height=260&section=header&text=Muhammad%20Rizwan-ul-Hassan&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Full%20Stack%20Software%20Engineer&descSize=20&descAlignY=62&animation=fadeIn" width="100%" alt="banner" /> </div> <br /> <!-- TAGLINE + PILL LINKS --> <p align="center"> <a href="https://muhammad-rizwan-ul-hassan-portfolio.netlify.app/"><img src="https://img.shields.io/badge/▲%20PORTFOLIO-10B981?style=for-the-badge&logo=vercel&logoColor=white" /></a> &nbsp; <a href="mailto:muhammadrizwanulhassan5@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a> &nbsp; <a href="https://wa.me/923475381198"><img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a> </p> <br /> <p align="center"> I'm a <strong>Full Stack Software Engineer</strong> building commercial, production-grade systems in <strong>Django, Python &amp; React</strong>. I design and ship applications end-to-end — from data models and business logic to REST APIs, async workflows, real-time channels, and modern user interfaces. </p> <p align="center"> Currently shipping a commercial platform for engineers across <strong>North America</strong> — with a focus on clean architecture, reliability, and systems that hold up in production. </p> <br /> <!-- CATEGORY BADGES --> <p align="center"> <img src="https://img.shields.io/badge/BACKEND-8B5CF6?style=for-the-badge&labelColor=8B5CF6&color=8B5CF6" /> <img src="https://img.shields.io/badge/REST%20APIs-10B981?style=for-the-badge&labelColor=10B981&color=10B981" /> <img src="https://img.shields.io/badge/ASYNC%20%26%20REAL--TIME-F59E0B?style=for-the-badge&labelColor=F59E0B&color=F59E0B" /> <img src="https://img.shields.io/badge/CLOUD-3B82F6?style=for-the-badge&labelColor=3B82F6&color=3B82F6" /> <img src="https://img.shields.io/badge/MULTI--TENANT-EF4444?style=for-the-badge&labelColor=EF4444&color=EF4444" /> </p> <br /> <hr /> <!-- ═══════════════════════════════════════════════════════════════════════ TECH STACK — grouped with colored category pills, then logo grids ═══════════════════════════════════════════════════════════════════════ --> <h1 align="center">Tech Stack</h1> <br /> <!-- BACKEND CORE --> <div align="center"> <img src="https://img.shields.io/badge/%2B%20BACKEND%20CORE-8B5CF6?style=for-the-badge" /> </div> <br /> <p align="center"> <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55" height="55" alt="Python" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="55" height="55" alt="Django" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="55" height="55" alt="FastAPI" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.simpleicons.org/celery/37B24A" width="55" height="55" alt="Celery" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="55" height="55" alt="Node.js" /></a> </p> <p align="center"> <sub>Python &nbsp;·&nbsp; Django &nbsp;·&nbsp; FastAPI &nbsp;·&nbsp; Celery &nbsp;·&nbsp; Django Channels &nbsp;·&nbsp; DRF</sub> </p> <br /> <!-- DATABASES & DATA --> <div align="center"> <img src="https://img.shields.io/badge/%2B%20DATABASES%20%26%20DATA-10B981?style=for-the-badge" /> </div> <br /> <p align="center"> <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="55" height="55" alt="PostgreSQL" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="55" height="55" alt="MySQL" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="55" height="55" alt="Redis" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="55" height="55" alt="NumPy" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="55" height="55" alt="Pandas" /></a> </p> <p align="center"> <sub>PostgreSQL &nbsp;·&nbsp; PostGIS &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; Redis &nbsp;·&nbsp; NumPy &nbsp;·&nbsp; Pandas &nbsp;·&nbsp; SciPy</sub> </p> <br /> <!-- APIs & AUTH --> <div align="center"> <img src="https://img.shields.io/badge/%2B%20APIs%20%26%20AUTH-F59E0B?style=for-the-badge" /> </div> <br /> <p align="center"> <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="55" height="55" alt="Swagger" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.simpleicons.org/jsonwebtokens/D63AFF" width="55" height="55" alt="JWT" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.simpleicons.org/socketdotio/25c2a0" width="55" height="55" alt="WebSockets" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.simpleicons.org/auth0/EB5424" width="55" height="55" alt="Auth0" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="55" height="55" alt="Postman" /></a> </p> <p align="center"> <sub>REST APIs &nbsp;·&nbsp; OpenAPI / Swagger &nbsp;·&nbsp; JWT &nbsp;·&nbsp; Auth0 &nbsp;·&nbsp; WebSockets &nbsp;·&nbsp; Postman</sub> </p> <br /> <!-- CLOUD & INFRASTRUCTURE --> <div align="center"> <img src="https://img.shields.io/badge/%2B%20CLOUD%20%26%20INFRASTRUCTURE-3B82F6?style=for-the-badge" /> </div> <br /> <p align="center"> <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="55" height="55" alt="Docker" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="55" height="55" alt="Linux" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="55" height="55" alt="AWS" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="55" height="55" alt="Firebase" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="55" height="55" alt="Nginx" /></a> </p> <p align="center"> <sub>Docker &nbsp;·&nbsp; Linux (Ubuntu) &nbsp;·&nbsp; AWS S3 &nbsp;·&nbsp; AWS SES &nbsp;·&nbsp; Firebase &nbsp;·&nbsp; Nginx</sub> </p> <br /> <!-- TESTING & TOOLING --> <div align="center"> <img src="https://img.shields.io/badge/%2B%20TESTING%20%26%20TOOLING-EF4444?style=for-the-badge" /> </div> <br /> <p align="center"> <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="55" height="55" alt="pytest" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="55" height="55" alt="Git" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="55" height="55" alt="GitHub" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="55" height="55" alt="VS Code" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="55" height="55" alt="Jira" /></a> </p> <p align="center"> <sub>pytest &nbsp;·&nbsp; Git &nbsp;·&nbsp; GitHub &nbsp;·&nbsp; VS Code &nbsp;·&nbsp; Jira &nbsp;·&nbsp; ClickUp &nbsp;·&nbsp; Agile / Scrum</sub> </p> <br /> <!-- FRONTEND (SUPPORTING) --> <div align="center"> <img src="https://img.shields.io/badge/%2B%20FRONTEND%20(SUPPORTING)-06B6D4?style=for-the-badge" /> </div> <br /> <p align="center"> <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="55" height="55" alt="React" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="55" height="55" alt="HTML5" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="55" height="55" alt="CSS3" /></a>&nbsp;&nbsp; <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="55" height="55" alt="Tailwind" /></a> </p> <p align="center"> <sub>React &nbsp;·&nbsp; HTML5 &nbsp;·&nbsp; CSS3 &nbsp;·&nbsp; Tailwind</sub> </p> <br /> <hr /> <!-- ═══════════════════════════════════════════════════════════════════════ FEATURED WORK ═══════════════════════════════════════════════════════════════════════ --> <h1 align="center">Currently Building</h1> <br /> <table align="center"> <tr> <td> <h3>🚀 Tile Design — Commercial Backend Platform</h3> <p>A production platform serving engineers and contractors across <strong>North America</strong>. Backend handles large dataset ingestion, elevation processing, flow analysis, and real-time progress streaming for long-running pipeline jobs.</p> <p> <img src="https://img.shields.io/badge/30%2B-REST%20Endpoints-10B981?style=flat-square" /> <img src="https://img.shields.io/badge/15%2B-Database%20Models-8B5CF6?style=flat-square" /> <img src="https://img.shields.io/badge/500%20MB%2B-Per--job%20Datasets-F59E0B?style=flat-square" /> <img src="https://img.shields.io/badge/6-Input%20Formats-3B82F6?style=flat-square" /> </p> <p><sub><strong>Stack:</strong> Django · DRF · PostgreSQL · Celery · Redis · Django Channels · Auth0</sub></p> </td> </tr> </table> <br /> <!-- ═══════════════════════════════════════════════════════════════════════ RECOGNITION ═══════════════════════════════════════════════════════════════════════ --> <h1 align="center">Recognition</h1> <br /> <table align="center"> <tr> <td width="100" align="center" valign="middle"> <h1>🏆</h1> </td> <td> <h3>Innovative Lyallpur 3.0 — Ranked 6th across Punjab</h3> <p>Competitive academic &amp; innovation event · The University of Faisalabad · 2025</p> <p><sub>Presented <strong>DiabeTech</strong> — an AI-based non-invasive diabetes &amp; retinopathy screening application using retinal image analysis.</sub></p> </td> </tr> </table> <br /> <hr /> <!-- FOOTER WAVE --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:1a3a2e,100:0D1218&height=120&section=footer" width="100%" alt="footer" />
+# Muhammad Rizwan-ul-Hassan
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1218,50:1a3a2e,100:F59E0B&height=260&section=header&text=Muhammad%20Rizwan-ul-Hassan&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Python%20Backend%20Engineer&descSize=20&descAlignY=62&animation=fadeIn" width="100%" alt="Profile banner" />
+</div>
+
+<div align="center">
+
+**Python Backend Engineer | Django & DRF | FastAPI | PostgreSQL | REST APIs | Celery**
+
+<a href="https://muhammad-rizwan-ul-hassan-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="mailto:muhammadrizwanulhassan5@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/muhammad-rizwan05"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://wa.me/923475381198"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+
+</div>
+
+## About Me
+
+I'm a **Python Backend Engineer** with professional experience building and maintaining commercial client projects and internal business platforms.
+
+My primary focus is backend development with **Python, Django, Django REST Framework, FastAPI, and PostgreSQL**. I work on REST API design, database architecture, authentication, multi-tenant systems, asynchronous processing, real-time communication, and data-intensive applications.
+
+I have also delivered full-stack applications using React and TypeScript, collaborating with teams and contributing to software used in real business operations.
+
+Currently working on client-facing software platforms serving engineering and business workflows across North America.
+
+---
+
+## Professional Experience & Selected Projects
+
+### Client Projects
+
+#### 1. Tile Design — FieldFlow360
+**Backend Developer | Commercial Client Project**
+
+A commercial agricultural drainage design platform supporting engineers, contractors, and farm operators across North America.
+
+- Developed 30+ REST API endpoints and 15+ database models using Django REST Framework and PostgreSQL/PostGIS.
+- Built geospatial data-processing workflows for large datasets, including LiDAR, LAS, GeoTIFF, Shapefile, CSV, and XML.
+- Worked on elevation processing, DEM generation, contouring, watershed analysis, and flow analysis.
+- Integrated USGS 3DEP and Canadian HRDEM elevation datasets.
+- Developed elevation profiling and pipe-depth generation logic with engineering constraints.
+- Implemented asynchronous processing and real-time progress updates using Celery, Redis, Django Channels, and WebSockets.
+- Worked on XML, PDF, Shapefile, and DXF import/export workflows.
+- Implemented authentication, role-based access, and multi-tenant data isolation.
+
+**Tech Stack:** Python · Django · DRF · PostgreSQL · PostGIS · Celery · Redis · Django Channels · WebSockets · Auth0
+
+#### 2. Contractor Management System
+**Backend Developer | Commercial Client Project**
+
+A multi-tenant field-service and contractor management platform for managing operational and business workflows.
+
+- Developed backend functionality for jobs, leads, contacts, equipment, vendors, organizations, files, and billing.
+- Implemented integration workflows with the Tile Design platform.
+- Built APIs for design requests, attachments, notes, shared outputs, and lifecycle tracking.
+- Worked on provider API authentication and asynchronous processing.
+- Implemented real-time updates using Django Channels and WebSockets.
+- Improved database queries, validation, API reliability, and automated testing.
+
+**Tech Stack:** Python · Django · DRF · PostgreSQL · Celery · Redis · Django Channels · WebSockets
+
+---
+
+### Internal Company Projects — INOVAQO
+
+#### 3. HRMS — Human Resource Management System
+**Sole Full-Stack Developer | Internal Company Platform**
+
+A complete HR management platform developed to replace an older system and centralize employee and HR operations.
+
+- Designed the application architecture, database schema, backend APIs, and frontend.
+- Developed 28 pages supporting Employee, Team Lead, and HR roles.
+- Built modules for attendance, shifts, leave management, approvals, employee records, recruitment, payroll, tasks, policies, and announcements.
+- Implemented role-based permissions and server-side data access controls.
+- Developed background jobs, scheduled workflows, email notifications, and automated reminders.
+- Worked on migration from the legacy system, including validation, dry runs, and rollback preparation.
+- Built automated tests and CI workflows.
+- Deployed the application on the company's internal server.
+
+**Tech Stack:** Python · Django · DRF · React · TypeScript · PostgreSQL · Procrastinate · Docker · pytest · Playwright
+
+#### 4. The Cabinet — Business Development & Job Intelligence Platform
+**Main Developer | Internal Company Platform**
+
+An internal platform that automates job discovery, opportunity analysis, engineer matching, and tailored application preparation.
+
+- Led research and development for collecting job opportunities through APIs, RSS feeds, and career-page scraping.
+- Integrated 8 job sources and 6 ATS platforms, including Greenhouse, Lever, Ashby, and Workable.
+- Developed job analysis and explainable ATS scoring for skills, responsibilities, experience, and keyword gaps.
+- Built automated CV tailoring and cover-letter generation workflows, including PDF generation.
+- Implemented validation to detect unsupported skills, experience, and achievements in generated CVs.
+- Developed scheduled collection pipelines, retries, rate limits, and failure recovery.
+- Integrated Gemini API for AI-assisted writing workflows, with controlled generation rounds.
+- Built application tracking and job pipeline functionality.
+
+**Tech Stack:** Python · Django · DRF · Celery · React · TypeScript · PostgreSQL · Redis · Gemini API · MiniLM · ONNX Runtime
+
+#### 5. Business Development Platform
+**Main Full-Stack Developer | Internal Company Platform**
+
+An internal platform replacing a large shared spreadsheet used to manage job applications, Upwork bids, outreach, leads, and follow-ups.
+
+- Designed the application architecture and database schema with 23 tables.
+- Developed authentication, access control, and three user roles.
+- Built core modules including Dashboard, Today, Log Work, Activities, Follow-ups, Leads, Notifications, Settings, and Audit Log.
+- Implemented spreadsheet data migration with duplicate detection and import validation.
+- Integrated team-developed Prospects, Reports, Team, and Insights modules into the application.
+- Developed automated reminders, notifications, reporting, and analytics workflows.
+- Implemented PostgreSQL row-level security and server-side ownership checks.
+- Built automated tests with 1,299 tests and approximately 99% code coverage.
+- Deployed the platform on the company's internal server.
+
+**Tech Stack:** Next.js · React · TypeScript · Tailwind CSS · Node.js · PostgreSQL · Drizzle ORM · Docker · Vitest · Playwright
+
+---
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| **Languages** | Python, JavaScript, TypeScript, SQL |
+| **Backend** | Django, Django REST Framework, FastAPI, Node.js |
+| **Databases** | PostgreSQL, PostGIS, MySQL, Redis |
+| **Async & Real-time** | Celery, Django Channels, WebSockets |
+| **Frontend** | React, Next.js, HTML5, CSS3, Tailwind CSS |
+| **APIs & Security** | REST APIs, JWT, Auth0, OpenAPI, Swagger |
+| **DevOps & Tools** | Docker, Linux, Nginx, Git, GitHub Actions |
+| **Testing** | pytest, Vitest, Playwright, API Testing |
+
+## Recognition
+
+### 🏆 Innovative Lyallpur 3.0 — Ranked 6th
+
+The University of Faisalabad · 2025
+
+Recognized for presenting **DiabeTech**, an AI-based non-invasive diabetes and retinopathy screening application using retinal image analysis.
+
+---
+
+<div align="center">
+
+**Building reliable backend systems and practical software solutions.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:1a3a2e,100:0D1218&height=120&section=footer" width="100%" alt="Footer banner" />
+
+</div>
